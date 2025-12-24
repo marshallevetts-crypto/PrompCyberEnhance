@@ -1,0 +1,8 @@
+
+{
+  "name": "MARSHALL'S PROMPT STYLIZER",
+  "description": "User prompt passed through my custom health and safety layer for high-fidelity digital decay.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
